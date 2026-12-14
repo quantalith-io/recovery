@@ -1,0 +1,372 @@
+[
+  {
+    "name": "@adraffy/ens-normalize",
+    "version": "1.11.1",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@noble/ciphers",
+    "version": "1.3.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@noble/ciphers",
+    "version": "2.4.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@noble/curves",
+    "version": "1.9.1",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@noble/curves",
+    "version": "2.4.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@noble/hashes",
+    "version": "1.8.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@noble/hashes",
+    "version": "2.2.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@noble/hashes",
+    "version": "2.4.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@noble/post-quantum",
+    "version": "0.7.1",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@scure/base",
+    "version": "1.2.6",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@scure/base",
+    "version": "2.4.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@scure/bip32",
+    "version": "1.7.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@scure/bip32",
+    "version": "2.4.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@scure/bip39",
+    "version": "1.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@scure/bip39",
+    "version": "2.4.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@scure/btc-signer",
+    "version": "2.4.1",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/accounts",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/addresses",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/assertions",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/codecs",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/codecs-core",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/codecs-data-structures",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/codecs-numbers",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/codecs-strings",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/errors",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/fast-stable-stringify",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/fixed-points",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/functional",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/instruction-plans",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/instructions",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/keys",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/kit",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/nominal-types",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/offchain-messages",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/options",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/plugin-core",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/plugin-interfaces",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/program-client-core",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/programs",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/promises",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/rpc",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/rpc-api",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/rpc-parsed-types",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/rpc-spec",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/rpc-spec-types",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/rpc-subscriptions",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/rpc-subscriptions-api",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/rpc-subscriptions-channel-websocket",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/rpc-subscriptions-spec",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/rpc-transformers",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/rpc-transport-http",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/rpc-types",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/signers",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/subscribable",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/sysvars",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/transaction-confirmation",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/transaction-introspection",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/transaction-messages",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@solana/transactions",
+    "version": "8.6.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "@typescript/typescript-linux-x64",
+    "version": "7.0.2",
+    "declaredLicense": "Apache-2.0"
+  },
+  {
+    "name": "abitype",
+    "version": "1.2.3",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "bufferutil",
+    "version": "4.2.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "chalk",
+    "version": "5.6.2",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "commander",
+    "version": "15.0.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "eventemitter3",
+    "version": "5.0.1",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "isows",
+    "version": "1.0.7",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "micro-packed",
+    "version": "0.11.1",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "node-gyp-build",
+    "version": "4.8.4",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "ox",
+    "version": "0.14.67",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "typescript",
+    "version": "7.0.2",
+    "declaredLicense": "Apache-2.0"
+  },
+  {
+    "name": "undici-types",
+    "version": "8.14.1",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "utf-8-validate",
+    "version": "6.1.0",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "viem",
+    "version": "2.58.10",
+    "declaredLicense": "MIT"
+  },
+  {
+    "name": "ws",
+    "version": "8.23.1",
+    "declaredLicense": "MIT"
+  }
+]

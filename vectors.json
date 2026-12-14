@@ -1,0 +1,76 @@
+{
+  "profile": "quantalith/seed24/v1",
+  "testOnly": true,
+  "neverFund": true,
+  "node": "v24.14.0",
+  "openssl": "3.5.5",
+  "entropy": "zero bytes x16 / x32",
+  "passphraseEmpty": true,
+  "conventional": [
+    {
+      "family": "evm",
+      "account": 0,
+      "branch": 0,
+      "index": 0,
+      "path": "m/44'/60'/0'/0/0",
+      "address": "0x9858EfFD232B4033E47d90003D41EC34EcaEda94"
+    },
+    {
+      "family": "bitcoin",
+      "account": 0,
+      "branch": 0,
+      "index": 0,
+      "path": "m/84'/0'/0'/0/0",
+      "address": "bc1qcr8te4kr609gcawutmrza0j4xv80jy8z306fyu"
+    },
+    {
+      "family": "bitcoin",
+      "account": 0,
+      "branch": 1,
+      "index": 0,
+      "path": "m/84'/0'/0'/1/0",
+      "address": "bc1q8c6fshw2dlwun7ekn9qwf37cu2rn755upcp6el"
+    },
+    {
+      "family": "solana",
+      "account": 0,
+      "branch": 0,
+      "index": 0,
+      "path": "m/44'/501'/0'/0'",
+      "address": "HAgk14JpMQLgt6rVgv7cBQFJWFto5Dqxi472uT3DKpqk"
+    }
+  ],
+  "activeOwner": "0x1111111111111111111111111111111111111111",
+  "emergency": [
+    {
+      "chainId": 31337,
+      "owner": "0xb11F6FA1D7cc29EfF8e27FB547CC260F55837E06",
+      "keyHash": "0xb97cc0705a9e00bcba3397649565215d35e2902e9394352ccade84d63719474a",
+      "publicKeySha256": "e81078cb3003285ebe5a69ff9ee430dd8491ebb2720fb6c7a46f2ffc471132a3"
+    },
+    {
+      "chainId": 1,
+      "owner": "0x9c93304aa6671198Ab02Bd9C00E6ca97C2351065",
+      "keyHash": "0x91a0e10054aa0a4956f0025ae08ce23c57747d4ca415979a6ebdc312714a3734",
+      "publicKeySha256": "87f1eb1718ed2c113e78ef092730d414bba02415be427f1196d6ca95b090702c"
+    },
+    {
+      "chainId": 8453,
+      "owner": "0x57698822CDaa4557f14544bacD4550D65Af5aD0e",
+      "keyHash": "0x87d272eaa45bc58719038020227794309a9eca7e96c4edbcd77d022fae76defd",
+      "publicKeySha256": "9528d234776ccfadd920147098ae70ca9395eeca72b5413600954b9df6fb2c5c"
+    },
+    {
+      "chainId": 137,
+      "owner": "0xa0d3A26d6e5dFeB9850051F9c4138ee5ce9e51C2",
+      "keyHash": "0x810313cbfe71920ee65de610e396c81c8f053cb4ae795ea8136486d5d676aedf",
+      "publicKeySha256": "34c78566f8f3e71cfb0b84ff59e81115fbd7f11df5c3e223c0fa22117cc87e5c"
+    },
+    {
+      "chainId": 42161,
+      "owner": "0x3d658AF43062ad20C4B7826A826fE5Be3EfF4059",
+      "keyHash": "0x67cfc56f40fa19ca1c42d97e3d6857a07f625b5f75d4298d3729ec569c583866",
+      "publicKeySha256": "623057ddc8fcf4181a7e5ebf578c35f1f71653d93d5a0faf9d69c7d4fe02d4c8"
+    }
+  ]
+}

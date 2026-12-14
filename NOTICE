@@ -1,0 +1,11 @@
+QUANTALITH Open Research | Independent seed recovery
+Original contributions by QUANTALITH Research contributors.
+Apache License 2.0 applies to original contributions. Names and marks are excluded.
+Independent specifications, external tools and cited works retain their own terms.
+
+ZKNoxHQ ETHDILITHIUM, https://github.com/ZKNoxHQ/ETHDILITHIUM/tree/ccdc874beed00253e5ed7818c0c4d40fb3989ccc
+Copyright (c) 2025 ZKNoxHQ. Copyright (C) 2026 ZKNOX.
+MIT terms in vendor/zknox/LICENSE. Source headers retained.
+The public key encoding excerpt in encoding.mjs is adapted from js/mldsa65.js under MIT. Imports, hex conversion and scope changed. The two vendor helper modules are unmodified.
+
+Package manager dependencies are fetched separately and retain their licenses. See DEPENDENCIES.json for observed package metadata.
